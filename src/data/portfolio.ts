@@ -210,30 +210,31 @@ export const PROJECTS: ProjectItem[] = [
     secondaryAccent: '#38bdf8',
     year: '2026',
     liveUrl: 'https://bioatlas-humano-3d.vercel.app',
+    repoPrivate: true,
     title: 'BioAtlas 3D',
     subtitle: {
-      pt: 'Estúdio interativo de anatomia e fisiologia humana',
-      en: 'Interactive human anatomy and physiology studio',
+      pt: 'Estúdio interativo de anatomia e fisiologia humana em 3D no navegador',
+      en: 'Interactive 3D human anatomy & physiology studio in the browser',
     },
     summary: {
-      pt: 'Explore o corpo humano em 3D, dos sistemas anatômicos e órgãos vitais à fisiologia celular, direto no navegador.',
-      en: 'Explore the human body in 3D, from anatomical systems and vital organs to cellular physiology, directly in the browser.',
+      pt: 'Atlas 3D interativo em WebGL e Three.js do corpo humano, cobrindo sistemas anatômicos, órgãos vitais, dissecação multiplanar, microfisiologia celular e simulação clínica.',
+      en: 'Interactive WebGL/Three.js 3D human body atlas covering anatomical systems, vital organs, multiplanar dissection, cellular microphysiology, and clinical simulation.',
     },
     highlights: {
       pt: [
-        'Visualização 3D de sistemas anatômicos e órgãos vitais',
-        'Dissecção em vários planos e simulações clínicas',
+        'Exploração 3D de sistemas anatômicos, órgãos vitais e dissecação cirúrgica multiplanar em WebGL/Three.js',
+        'Módulos de microfisiologia celular e simulação clínica direto no navegador com Vite',
       ],
       en: [
-        '3D views of anatomical systems and vital organs',
-        'Multiplanar dissection and clinical simulations',
+        'Interactive 3D exploration of anatomical systems, vital organs, and multiplanar surgical dissection in WebGL/Three.js',
+        'Cellular microphysiology and clinical simulation modules running directly in the browser with Vite',
       ],
     },
     metrics: [
-      { label: { pt: 'Motor', en: 'Engine' }, value: 'WebGL 3D' },
-      { label: { pt: 'Acesso', en: 'Access' }, value: 'Public Web' },
+      { label: { pt: 'Motor', en: 'Engine' }, value: 'WebGL / Three.js' },
+      { label: { pt: 'Plataforma', en: 'Platform' }, value: 'Vite + 3D' },
     ],
-    stack: ['Vite', 'Three.js', 'WebGL'],
+    stack: ['Vite', 'Three.js', 'WebGL', 'JavaScript', 'Tailwind CSS'],
   },
 ];
 
