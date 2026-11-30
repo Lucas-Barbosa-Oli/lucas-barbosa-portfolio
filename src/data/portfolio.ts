@@ -202,39 +202,38 @@ export const PROJECTS: ProjectItem[] = [
     stack: ['Python', 'Telegram API', 'REST APIs', 'Automation'],
   },
   {
-    id: 'atlas-anatomia-3d',
+    id: 'bioatlas-humano-3d',
     slug: '05',
     featured: false,
     category: 'web',
     accent: '#34d399',
     secondaryAccent: '#38bdf8',
     year: '2026',
-    liveUrl: 'https://atlas-anatomia-3d-three.vercel.app',
-    repoPrivate: true,
-    title: 'Atlas Anatomia 3D',
+    liveUrl: 'https://bioatlas-humano-3d.vercel.app',
+    title: 'BioAtlas 3D',
     subtitle: {
-      pt: 'Visualização anatômica interativa em 3D direto no navegador',
-      en: 'Interactive 3D anatomical viewer in the browser',
+      pt: 'Estúdio interativo de anatomia e fisiologia humana',
+      en: 'Interactive human anatomy and physiology studio',
     },
     summary: {
-      pt: 'Aplicação web com renderização 3D voltada ao estudo anatômico com controles de câmera orbitais sem necessidade de plugins.',
-      en: 'Browser-based 3D visualization app for interactive anatomical study with orbital camera controls.',
+      pt: 'Explore o corpo humano em 3D, dos sistemas anatômicos e órgãos vitais à fisiologia celular, direto no navegador.',
+      en: 'Explore the human body in 3D, from anatomical systems and vital organs to cellular physiology, directly in the browser.',
     },
     highlights: {
       pt: [
-        'Inspeção espacial com controles orbitais direto no navegador',
-        'Publicado na Vercel com acesso público instantâneo',
+        'Visualização 3D de sistemas anatômicos e órgãos vitais',
+        'Dissecção em vários planos e simulações clínicas',
       ],
       en: [
-        'Orbital camera inspection directly in the browser',
-        'Public web deployment with zero setup required',
+        '3D views of anatomical systems and vital organs',
+        'Multiplanar dissection and clinical simulations',
       ],
     },
     metrics: [
       { label: { pt: 'Motor', en: 'Engine' }, value: 'WebGL 3D' },
       { label: { pt: 'Acesso', en: 'Access' }, value: 'Public Web' },
     ],
-    stack: ['JavaScript', 'HTML & CSS', 'Three.js', 'WebGL'],
+    stack: ['Vite', 'Three.js', 'WebGL'],
   },
 ];
 
